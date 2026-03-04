@@ -1,4 +1,4 @@
-# 🎙️ FinVoice Engine  
+# 🎙️ FinVoice Engine : AI Voice Financial Agent
 ## End-to-End Speech-Driven Financial AI Assistant
 
 FinVoice Engine is a modular, speech-to-speech AI system that converts natural spoken language into structured financial actions and responds with intelligent voice feedback.
@@ -146,10 +146,10 @@ to
 
 ## 🧪 Running the Project
 
-```bash
+```
 pip install -r requirements.txt
 python main.py
-
+```
 Ensure microphone permissions are enabled.
 
 📈 Engineering Strengths Demonstrated
