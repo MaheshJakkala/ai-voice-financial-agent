@@ -1,0 +1,24 @@
+# requirements.txt
+
+# Core Frameworks
+fastapi
+uvicorn
+streamlit
+requests
+
+# Voice Agent
+faster-whisper
+pyttsx3
+ffmpeg-python
+soundfile
+
+# Retrieval + Embeddings
+faiss-cpu
+sentence-transformers
+
+# LLM 
+microsoft-phi2
+
+# Environment Handling
+python-dotenv
+
